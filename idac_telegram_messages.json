@@ -34,5 +34,11 @@
     "chat_id": -1002236892283,
     "topic_id": 12798,
     "message_id": 20070
+  },
+  {
+    "event_id": 8720,
+    "chat_id": -1002236892283,
+    "topic_id": 12798,
+    "message_id": 20135
   }
 ]
